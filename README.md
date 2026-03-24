@@ -1,3 +1,10 @@
+<img width="1478" height="132" alt="image" src="https://github.com/user-attachments/assets/5aef3db9-d8d6-46fe-8816-67285ca3e16a" />
+
+
+
+
+
+
 [![PyPI version](https://img.shields.io/pypi/v/ansible-core.svg)](https://pypi.org/project/ansible-core)
 [![Docs badge](https://img.shields.io/badge/docs-latest-brightgreen.svg)](https://docs.ansible.com/ansible/latest/)
 [![Chat badge](https://img.shields.io/badge/chat-IRC-brightgreen.svg)](https://docs.ansible.com/ansible/devel/community/communication.html)
